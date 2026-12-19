@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wardrobe Bud: Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<aside id="sidebar"></aside>
+<main id="main">
+  <h1>Good to see you!</h1>
+  <p class="note">Here's what's hanging in your closet today.</p>
+
+  <section aria-labelledby="h-count">
+    <h2 id="h-count">Closet count</h2>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section aria-labelledby="h-quick">
+    <h2 id="h-quick">Quick outfit idea</h2>
+    <div id="quick"></div>
+    <div class="row"><button class="btn" id="quickBtn" type="button">Try another idea</button></div>
+  </section>
+
+  <section aria-labelledby="h-fav">
+    <h2 id="h-fav">Favorite outfits</h2>
+    <div class="grid" id="favs"></div>
+  </section>
+
+  <section aria-labelledby="h-recent">
+    <h2 id="h-recent">Recently added</h2>
+    <div class="grid" id="recent"></div>
+  </section>
+
+  <section aria-labelledby="h-worn">
+    <h2 id="h-worn">Recently worn</h2>
+    <div class="grid" id="worn"></div>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
